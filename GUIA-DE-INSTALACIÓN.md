@@ -15,3 +15,6 @@ Descarga e instala Visual Studio Code desde su sitio web oficial  [Aquí](https:
 ![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/9fa0525b-9e24-4c99-b6ce-b9cd2e05119b)
 
 Si aún no tienes una cuenta: Abre una cuenta en github [aquí](https://github.com/), sigue los pasos para crear una cuenta o si no, regístrate siguiendo los pasos. 
+
+# 4. Instalar Git
+Debes instalar git, para esto debes acceder a su sitio web oficial y descargarlo, [DESCARGAR](https://git-scm.com/downloads), sigue los pasos. 
