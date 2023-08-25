@@ -12,4 +12,6 @@ Para poder correr la aplicación necesitarás de un computador de 64x, con el si
 Descarga e instala Visual Studio Code desde su sitio web oficial  [Aquí](https://code.visualstudio.com/download), sigue los pasos de instalación.
 
 # 3. Regístrate en GitHub 
-si aún no tienes una cuenta: Abre una cuenta en github [aquí](https://github.com/) en la opción Sign Up si aún no tienes una cuenta, si ya la tienes, entra dando click en Sign in.
+![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/9fa0525b-9e24-4c99-b6ce-b9cd2e05119b)
+
+si aún no tienes una cuenta: Abre una cuenta en github [aquí](https://github.com/), sigue los pasos para crear una cuenta o si no, regístrate siguiendo los pasos. 
