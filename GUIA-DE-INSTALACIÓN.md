@@ -26,3 +26,4 @@ Debes instalar git, para esto debes acceder a su sitio web oficial y descargarlo
 # 5. Creación De Carpeta En VISUAL STUDIO CODE
 Este paso implica dirigirte hacia tu escritorio y generar una carpeta fresca utilizando el nombre que más te agrade; se sugiere optar por el nombre "App". Después, procede a lanzar la aplicación Visual Studio Code; en la esquina superior izquierda, verás un conjunto de alternativas. Selecciona la alternativa "File" y posteriormente "Open folder". Esto te llevará al explorador de archivos, donde deberás ubicar y marcar la carpeta que hayas creado previamente. Una vez que hayas cargado la carpeta, regresa al menú en la esquina superior derecha y elige "Terminal", seguido de "New terminal". De esta manera, activarás una terminal en la parte inferior de la interfaz de Visual Studio Code.
 
+![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/17fcc1c2-2762-4eaf-969e-4ec299896d53)
