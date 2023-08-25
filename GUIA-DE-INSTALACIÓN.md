@@ -36,3 +36,4 @@ Para esto debes dirigirte a tu carpeta creada, de ahí debes señalar en la barr
 
 De ahí, debes escribir el comando git clone y pegar la url del repositorio que es: https://github.com/JuanM-222/gestion-de-la-configuracion.git, luego darle enter.
 ![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/50b10143-c921-4db7-b01b-ab7229bbadd3)
+terminando aquí, sigue los pasos de este video : [CLONAR REPOSITORIO](https://www.youtube.com/watch?v=XycExtQ31GE)
