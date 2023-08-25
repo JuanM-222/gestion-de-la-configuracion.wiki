@@ -1,1 +1,1 @@
-Welcome to the gestion-de-la-configuracion wiki!
+GUIA DE INSTALACIÓN Y CONFIGURACIÓN
