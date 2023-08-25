@@ -7,6 +7,7 @@ Para poder correr la aplicación necesitarás de un computador de 64x, con el si
 
 # 2. Instalación de Visual Studio Code:
 
+
 Descarga e instala Visual Studio Code desde su sitio web oficial  [Aquí](https://code.visualstudio.com/download), sigue los pasos de instalación.
 
 # 3. Regístrate en GitHub 
