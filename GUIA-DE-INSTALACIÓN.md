@@ -5,8 +5,10 @@ para el desarrollo y acceso del proyecto es necesario instalar y configurar el e
 
 Para poder correr la aplicación necesitarás de un computador de 64x, con el sistema operativo Windows 10 instalado, y un navegador de tu preferencia, la recomendación es Google Chrome.
 
-# 2. Instalación de Visual Studio Code:
+# 2. Instalación de Visual Studio Code: 
+
 ![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/179a37bb-a244-4b55-95ea-9e1ab8848266)
+
 Descarga e instala Visual Studio Code desde su sitio web oficial  [Aquí](https://code.visualstudio.com/download), sigue los pasos de instalación.
 
 # 3. Regístrate en GitHub 
