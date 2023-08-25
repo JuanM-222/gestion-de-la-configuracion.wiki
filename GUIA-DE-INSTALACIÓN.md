@@ -1,1 +1,1 @@
-# GUIA DE INSTALACIÓN Y CONFIGURACIÓN# 
+para el desarrollo y acceso del proyecto es necesario instalar y configurar el entorno. ¡¡No olvides saltarte ningún paso!! 
