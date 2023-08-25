@@ -30,3 +30,9 @@ Este paso implica dirigirte hacia tu escritorio y generar una carpeta fresca uti
 
 ![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/e4ea2b8b-8fcc-40fe-9acd-4af3c49c4eeb)
 
+# 6. Clonar Repositorio En Tú Carpeta Creada.
+Para esto debes dirigirte a tu carpeta creada, de ahí debes señalar en la barra de busqueda y escribir cmd, de ahí darle enter para ejecutar
+![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/e14e017d-7a20-416f-bbf2-64613e8b56ea)
+
+De ahí, debes escribir el comando git clone y pegar la url del repositorio que es: https://github.com/JuanM-222/gestion-de-la-configuracion.git, luego darle enter.
+![image](https://github.com/JuanM-222/gestion-de-la-configuracion/assets/125503688/50b10143-c921-4db7-b01b-ab7229bbadd3)
